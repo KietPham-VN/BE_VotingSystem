@@ -17,4 +17,5 @@ public sealed record AccountDto(
     string Name,
     byte Semester,
     string Department,
-    bool IsAdmin);
+    bool IsAdmin
+);
